@@ -1,14 +1,14 @@
 {
   "organizacao": "apache",
-  "inicio": "2026-12-18T15:29:54.028805+00:00",
-  "fim": "2026-12-18T15:30:34.414066+00:00",
-  "duracao_segundos": 40.39,
+  "inicio": "2026-12-19T14:48:53.548937+00:00",
+  "fim": "2026-12-19T14:49:27.730030+00:00",
+  "duracao_segundos": 34.18,
   "paginas_percorridas": 33,
-  "registros_esperados": 3204,
-  "registros_processados": 3204,
+  "registros_esperados": 3205,
+  "registros_processados": 3205,
   "status": "sucesso",
   "erro": null,
   "arquivo_csv": "data/output/github_repos_apache.csv",
-  "sha256_csv": "3aad39ef1bfea33a8915059e636102e8ad6b62c022017be444e5dffe4dd3856b",
+  "sha256_csv": "85f13a17c5c47cf980261bb324717509d224cc14538bbeea1bfd57d0c9c00b8e",
   "origem_execucao": "agendado"
 }
